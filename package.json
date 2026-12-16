@@ -37,7 +37,7 @@
     "lint-staged": "17.7.0",
     "prettier": "3.10.3",
     "sass": "1.109.0",
-    "style-dictionary": "5.8.0",
+    "style-dictionary": "5.8.1",
     "tsx": "4.23.16",
     "typescript": "6.0.3",
     "typescript-eslint": "8.76.0"
